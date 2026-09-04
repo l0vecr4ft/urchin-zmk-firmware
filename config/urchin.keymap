@@ -79,7 +79,7 @@
 			label = "BASE";
 			bindings = <
 			&kp Q       &kp W       &kp E        &kp R         &kp T              &kp Y         &kp U          &kp I        &kp O        &kp P
-			&qt LCTRL A  &qt LGUI S  &qt LALT D  &qt LSHIFT F  &qt LC(LS(LA(LGUI))) G              &qt RC(RS(RA(RGUI))) H         &qt RSHIFT J   &qt RALT K  &qt RGUI L   &qt RCTRL SEMI
+			&qt LCTRL A  &qt LGUI S  &qt LALT D  &qt LSHIFT F  &qt LC(LA(LGUI)) G              &qt LC(LA(LGUI)) H         &qt RSHIFT J   &qt RALT K  &qt RGUI L   &qt RCTRL SEMI
 			&kp Z       &kp X       &kp C        &kp V         &kp B              &kp N         &kp M          &kp COMMA    &kp DOT      &kp FSLH
 			                                     &lt NSYM TAB  &lt NAV SPACE      &lt FUN BSPC  &kp RETURN
 			>;
