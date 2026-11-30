@@ -146,11 +146,6 @@
             key-positions = <5 6>;
             bindings = <&kp RBRC>;
         };
-        grave {
-            timeout-ms = <50>;
-            key-positions = <22 23>;
-            bindings = <&kp GRAVE>;
-        };
         tilde {
             timeout-ms = <50>;
             key-positions = <21 22>;
@@ -161,11 +156,6 @@
             key-positions = <20 21>;
             bindings = <&kp PIPE>;
         };
-        single_quote {
-            timeout-ms = <50>;
-            key-positions = <26 27>;
-            bindings = <&kp SQT>;
-        };
         double_quote {
             timeout-ms = <50>;
             key-positions = <27 28>;
@@ -175,6 +165,16 @@
             timeout-ms = <50>;
             key-positions = <28 29>;
             bindings = <&kp BSLH>;
+        };
+        less {
+            timeout-ms = <50>;
+            key-positions = <22 23>;
+            bindings = <&kp LT>;
+        };
+        great {
+            timeout-ms = <50>;
+            key-positions = <26 27>;
+            bindings = <&kp GT>;
         };
 	};
 
