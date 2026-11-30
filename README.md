@@ -48,7 +48,7 @@ I modificatori sulla home row sono *home row mods*: tenuti premuti diventano mod
 
 * **Hyper** = Ctrl+Alt+Gui insieme.
 * Tab (pollice sinistro) tenuto = layer NSYM, Spazio tenuto = layer NAV, Backspace (pollice destro) tenuto = layer FUN.
-* Gli HRM usano un unico behavior, `hrm`: `balanced`, tapping term 200 ms, quick-tap 200 ms, idle richiesto 150 ms. Non c'è filtro per mano, quindi le scorciatoie con modificatore e tasto sulla stessa mano funzionano. Il quick-tap permette di ripetere una lettera con un doppio tap veloce (tap, rilascio, nuova pressione entro 200 ms, anche tenuta premuta). Il backspace sul pollice destro usa `lqt`, un layer-tap con lo stesso quick-tap, così si può tenere premuto dopo un tap.
+* Gli HRM usano un unico behavior, `hrm`: `balanced`, tapping term 200 ms, quick-tap 200 ms, idle richiesto 150 ms. Non c'è filtro per mano, quindi le scorciatoie con modificatore e tasto sulla stessa mano funzionano. Il quick-tap permette di ripetere una lettera con un doppio tap veloce (tap, rilascio, nuova pressione entro 200 ms, anche tenuta premuta). Space e backspace sui pollici usano `lqt`, un layer-tap con lo stesso quick-tap, così si possono tenere premuti dopo un tap.
 
 ### 1. NSYM: numeri e simboli (tieni Tab)
 
