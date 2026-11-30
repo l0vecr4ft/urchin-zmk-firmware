@@ -98,6 +98,36 @@
 			key-positions = <30 31>;  // i due pollici sinistri (TAB + SPACE) -> toggle MOUSE
 			bindings = <&tog MOU>;
 		};
+        left_bracket {
+            timeout-ms = <50>;
+            key-positions = <2 3>;
+            bindings = <&kp LPAR>;
+        };
+        right_bracket {
+            timeout-ms = <50>;
+            key-positions = <6 7>;
+            bindings = <&kp RPAR>;
+        };
+        left_square_bracket {
+            timeout-ms = <50>;
+            key-positions = <1 2>;
+            bindings = <&kp LBKT>;
+        };
+        right_square_bracket {
+            timeout-ms = <50>;
+            key-positions = <7 8>;
+            bindings = <&kp RBKT>;
+        };
+        left_curly_bracket {
+            timeout-ms = <50>;
+            key-positions = <3 4>;
+            bindings = <&kp LBRC>;
+        };
+        right_curly_bracket {
+            timeout-ms = <50>;
+            key-positions = <5 6>;
+            bindings = <&kp RBRC>;
+        };
 	};
 
 	keymap {
