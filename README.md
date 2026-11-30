@@ -49,11 +49,12 @@ I modificatori sulla home row sono *home row mods*: tenuti premuti diventano mod
 * **Hyper** = Ctrl+Alt+Gui insieme.
 * Tab (pollice sinistro) tenuto = layer NSYM, Spazio tenuto = layer NAV, Backspace (pollice destro) tenuto = layer FUN.
 * Gli HRM usano un unico behavior, `hrm`: `balanced`, tapping term 200 ms, quick-tap 200 ms, idle richiesto 150 ms. Non c'è filtro per mano, quindi le scorciatoie con modificatore e tasto sulla stessa mano funzionano. Il quick-tap permette di ripetere una lettera con un doppio tap veloce (tap, rilascio, nuova pressione entro 200 ms, anche tenuta premuta). Space e backspace sui pollici usano `lqt`, un layer-tap con lo stesso quick-tap, così si possono tenere premuti dopo un tap.
+* **Backspace + Shift = Canc**: il behavior `bspc_del` (mod-morph) invia `Delete` se Shift è attivo, altrimenti `Backspace`. È usato sul pollice destro (`lqt_bd`, layer-tap con quick-tap), nei layer NSYM e NAV e nella combo O + P.
 
 ### 1. NSYM: numeri e simboli (tieni Tab)
 
 ```
- Esc     ·       Shift+\ \       ·          7       8       9       -       /
+ ·       ·       Shift+\ \       ·          7       8       9       -       /
  Ctrl    Cmd     Alt     Shift   ·          4       5       6       Shift+= Shift+8
  ·       [       Shift+9 Shift+0 ]          1       2       3       ,       =
 
@@ -63,7 +64,7 @@ I modificatori sulla home row sono *home row mods*: tenuti premuti diventano mod
 ### 2. NAV: navigazione e media (tieni Spazio)
 
 ```
- ·       Mute    Vol-    Vol+    ·          ·       ·       ·       ·       Canc
+ ·       Mute    Vol-    Vol+    ·          ·       ·       ·       ·       ·
  Ctrl    Cmd     Alt     Shift   ·          ←       ↓       ↑       →       ·
  ·       Prev    Next    Play    ·          Home    PgDn    PgUp    End     ·
 
@@ -108,7 +109,7 @@ Tutte con finestra di 50 ms. Le posizioni sono quelle della riga indicata.
 | Combo | Tasti | Azione |
 |:---|:---|:---|
 | Escape | Q + W | `Esc` |
-| Backspace | O + P | `Backspace` |
+| Backspace | O + P | `Backspace` (con Shift: `Canc`) |
 | Caps Word | F + J | Caps Word |
 | Bluetooth | Q + P | Layer BT (finché tenuti) |
 | Mouse | Tab + Spazio (pollici sinistri) | Attiva/disattiva il layer MOUSE |
