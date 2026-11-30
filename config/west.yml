@@ -6,9 +6,9 @@ manifest:
       # kyek / duckyb
     - name: duckyb
       url-base: https://github.com/duckyb
-      # nice-view-battery
-    - name: infely
-      url-base: https://github.com/infely
+    # nice!oled / nice!epaper
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -17,8 +17,8 @@ manifest:
     - name: urchin-zmk-module
       remote: duckyb
       revision: main
-    - name: nice-view-battery
-      remote: infely
+    - name: zmk-nice-oled
+      remote: mctechnology17
       revision: main
   self:
     path: config
