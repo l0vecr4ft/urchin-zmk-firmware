@@ -22,14 +22,16 @@
 / {
 	behaviors {
 		// Home row mods: tap = lettera, hold = modificatore.
+		// quick-tap: tap, rilascio e nuova pressione entro 200 ms ripete la
+		// lettera (anche tenendola premuta) invece di attivare il modificatore.
 		// Uso: "&hrm MOD KEY"
 		hrm: home_row_mod {
 			compatible = "zmk,behavior-hold-tap";
 			label = "HRM";
 			#binding-cells = <2>;
 			flavor = "balanced";
-			tapping-term-ms = <280>;
-			quick-tap-ms = <175>;
+			tapping-term-ms = <200>;
+			quick-tap-ms = <200>;
 			require-prior-idle-ms = <150>;
 			bindings = <&kp>, <&kp>;
 		};
