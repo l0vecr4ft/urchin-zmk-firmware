@@ -36,7 +36,7 @@ La tastiera ha 6 layer. Legenda: `·` = nessuna azione (`&none`).
 
 ### 0. BASE
 
-I modificatori sulla home row sono *home row mods posizionali*: tenuti premuti diventano modificatori, toccati scrivono la lettera.
+I modificatori sulla home row sono *home row mods*: tenuti premuti diventano modificatori, toccati scrivono la lettera.
 
 ```
  Q       W       E       R       T          Y       U       I       O       P
@@ -48,7 +48,7 @@ I modificatori sulla home row sono *home row mods posizionali*: tenuti premuti d
 
 * **Hyper** = Ctrl+Alt+Gui insieme.
 * Tab (pollice sinistro) tenuto = layer NSYM, Spazio tenuto = layer NAV, Backspace (pollice destro) tenuto = layer FUN.
-* Gli HRM usano due behavior, `hml` (sinistra) e `hmr` (destra): `balanced`, tapping term 280 ms, quick-tap 175 ms, idle richiesto 150 ms. Il hold si attiva solo se il tasto successivo è premuto con l'**altra mano** (o con un pollice dell'altra mano). Le scorciatoie con modificatore e tasto sulla stessa mano vanno quindi fatte con il modificatore dell'altra mano.
+* Gli HRM usano un unico behavior, `hrm`: `balanced`, tapping term 280 ms, quick-tap 175 ms, idle richiesto 150 ms. Non c'è filtro per mano, quindi le scorciatoie con modificatore e tasto sulla stessa mano funzionano.
 
 ### 1. NSYM: numeri e simboli (tieni Tab)
 
