@@ -58,24 +58,6 @@
 			mods = <(MOD_LSFT | MOD_RSFT)>;
 		};
 
-		// Virgola; con Shift = ` (accento grave). Shift viene consumato dal morph.
-		comma_grave: comma_grave {
-			compatible = "zmk,behavior-mod-morph";
-			label = "COMMA_GRAVE";
-			#binding-cells = <0>;
-			bindings = <&kp COMMA>, <&kp GRAVE>;
-			mods = <(MOD_LSFT | MOD_RSFT)>;
-		};
-
-		// Punto; con Shift = ' (apostrofo). Shift viene consumato dal morph.
-		dot_sqt: dot_apostrophe {
-			compatible = "zmk,behavior-mod-morph";
-			label = "DOT_SQT";
-			#binding-cells = <0>;
-			bindings = <&kp DOT>, <&kp SQT>;
-			mods = <(MOD_LSFT | MOD_RSFT)>;
-		};
-
 		// Come &lqt ma il tap e' il mod-morph bspc_del (Backspace / Shift = Delete).
 		// Uso: "&lqt_bd LAYER 0" (il secondo parametro viene ignorato)
 		lqt_bd: layer_tap_quick_bspc_del {
@@ -91,69 +73,98 @@
 
 	combos {
 		compatible = "zmk,combos";
+
+		// Q + W
+		combo_esc {
+			timeout-ms = <50>;
+			key-positions = <0 1>;
+			bindings = <&kp ESC>;
+		};
+
+		// F + J
 		combo_capsword {
 			timeout-ms = <50>;
 			key-positions = <13 16>;
-				require-prior-idle-ms = <150>;
 			bindings = <&caps_word>;
 		};
+
+		// Q + P
 		combo_bluetooth {
 			timeout-ms = <50>;
-			key-positions = <0 9>;  // Q + P
-				require-prior-idle-ms = <150>;
+			key-positions = <0 9>;
 			bindings = <&mo BLUE>;
 		};
+
+		// TAB + SPACE (pollici sinistri)
 		combo_mouse {
 			timeout-ms = <50>;
-			key-positions = <30 31>;  // i due pollici sinistri (TAB + SPACE) -> toggle MOUSE
-				require-prior-idle-ms = <150>;
+			key-positions = <30 31>;
 			bindings = <&tog MOU>;
 		};
-        combo_lpar {
-            timeout-ms = <50>;
-            key-positions = <3 13>;
-            bindings = <&kp LPAR>;
-        };
-        combo_lbkt {
-            timeout-ms = <50>;
-            key-positions = <2 12>;
-            bindings = <&kp LBKT>;
-        };
-        combo_lbrc {
-            timeout-ms = <50>;
-            key-positions = <1 11>;
-            bindings = <&kp LBRC>;
-        };
-        cobo_rpar {
-            timeout-ms = <50>;
-            key-positions = <6 16>;
-            bindings = <&kp RPAR>;
-        };
-        combo_rbkt {
-            timeout-ms = <50>;
-            key-positions = <7 17>;
-            bindings = <&kp RBKT>;
-        };
-        combo_rbrc {
-            timeout-ms = <50>;
-            key-positions = <8 18>;
-            bindings = <&kp RBRC>;
-        };
-        combo_lt {
-            timeout-ms = <50>;
-            key-positions = <13 23>;
-            bindings = <&kp LT>;
-        };
-        combo_gt {
-            timeout-ms = <50>;
-            key-positions = <16 26>;
-            bindings = <&kp GT>;
-        };
-        combo_esc {
-            timeout-ms = <50>;
-            key-positions = <0 1>;
-            bindings = <&kp ESC>;
-        };
+
+		// W + S
+		combo_lbrc {
+			timeout-ms = <50>;
+			key-positions = <1 11>;
+			layers = <BASE>;
+			bindings = <&kp LBRC>;
+		};
+
+		// E + D
+		combo_lbkt {
+			timeout-ms = <50>;
+			key-positions = <2 12>;
+			layers = <BASE>;
+			bindings = <&kp LBKT>;
+		};
+
+		// R + F
+		combo_lpar {
+			timeout-ms = <50>;
+			key-positions = <3 13>;
+			layers = <BASE>;
+			bindings = <&kp LPAR>;
+		};
+
+		// F + V
+		combo_lt {
+			timeout-ms = <50>;
+			key-positions = <13 23>;
+			layers = <BASE>;
+			bindings = <&kp LT>;
+		};
+
+		// J + M
+		combo_gt {
+			timeout-ms = <50>;
+			key-positions = <16 26>;
+			layers = <BASE>;
+			bindings = <&kp GT>;
+		};
+
+		// U + J
+		combo_rpar {
+			timeout-ms = <50>;
+			key-positions = <6 16>;
+			layers = <BASE>;
+			bindings = <&kp RPAR>;
+		};
+
+		// I + K
+		combo_rbkt {
+			timeout-ms = <50>;
+			key-positions = <7 17>;
+			layers = <BASE>;
+			bindings = <&kp RBKT>;
+		};
+
+		// O + L
+		combo_rbrc {
+			timeout-ms = <50>;
+			key-positions = <8 18>;
+			layers = <BASE>;
+			bindings = <&kp RBRC>;
+		};
 	};
 
 	keymap {
@@ -163,10 +174,10 @@
 		default_layer {
 			label = "BASE";
 			bindings = <
-			&kp Q          &kp W       &kp E        &kp R         &kp T                    &kp Y               &kp U          &kp I        &kp O           &kp P
-			&hrm LCTRL A   &hrm LGUI S &hrm LALT D  &hrm LSHIFT F &hrm LC(LA(LGUI)) G      &hrm LC(LA(LGUI)) H &hrm RSHIFT J  &hrm RALT K  &hrm RGUI L     &hrm RCTRL SEMI
-			&kp Z          &kp X       &kp C        &kp V         &kp B                    &kp N               &kp M          &comma_grave &dot_sqt        &kp FSLH
-			                                        &lt NSYM TAB  &lqt NAV SPACE           &lqt_bd FUN 0       &kp RETURN
+			&kp Q           &kp W        &kp E         &kp R          &kp T                &kp Y                &kp U           &kp I         &kp O            &kp P
+			&hrm LCTRL A    &hrm LGUI S  &hrm LALT D   &hrm LSHIFT F  &hrm LC(LA(LGUI)) G  &hrm LC(LA(LGUI)) H  &hrm RSHIFT J   &hrm RALT K   &hrm RGUI L      &hrm RCTRL SEMI
+			&kp Z           &kp X        &kp C         &kp V          &kp B                &kp N                &kp M           &kp COMMA     &kp DOT          &kp FSLH
+			                                           &lt NSYM TAB   &lqt NAV SPACE       &lqt_bd FUN 0        &kp RETURN
 			>;
 		};
 
@@ -174,10 +185,10 @@
 		nsym_layer {
 			label = "NSYM";
 			bindings = <
-			&kp BSLH          &kp TILDE       &kp GRAVE &kp SQT      &kp DQT                    &kp N7              &kp N8         &kp N9       &kp MINUS       &kp FSLH
-			&kp LCTRL      &kp LGUI    &kp LALT     &kp LSHIFT    &none                    &kp N4              &kp N5         &kp N6       &kp LS(EQUAL)   &kp LS(N8)
-			&none          &none    &none   &none    &none                 &kp N1              &kp N2         &kp N3       &kp COMMA       &kp EQUAL
-			                                        &none         &none                    &bspc_del          &kp N0
+			&kp BSLH        &kp TILDE    &kp GRAVE     &kp SQT        &kp DQT              &kp N7               &kp N8          &kp N9        &kp MINUS        &kp FSLH
+			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp N4               &kp N5          &kp N6        &kp LS(EQUAL)    &kp LS(N8)
+			&none           &none        &none         &none          &none                &kp N1               &kp N2          &kp N3        &kp COMMA        &kp EQUAL
+			                                           &none          &none                &bspc_del            &kp N0
 			>;
 		};
 
@@ -185,10 +196,10 @@
 		nav_layer {
 			label = "NAV";
 			bindings = <
-			&none          &kp C_MUTE  &kp C_VOL_DN &kp C_VOL_UP  &none                    &none               &none          &none        &none           &none
-			&kp LCTRL      &kp LGUI    &kp LALT     &kp LSHIFT    &none                    &kp LEFT            &kp DOWN       &kp UP       &kp RIGHT       &none
-			&none          &kp C_PREV  &kp C_NEXT   &kp C_PP      &none                    &kp HOME            &kp PG_DN      &kp PG_UP    &kp END         &none
-			                                        &none         &none                    &bspc_del          &none
+			&none           &kp C_MUTE   &kp C_VOL_DN  &kp C_VOL_UP   &none                &none                &none           &none         &none            &none
+			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp LEFT             &kp DOWN        &kp UP        &kp RIGHT        &none
+			&none           &kp C_PREV   &kp C_NEXT    &kp C_PP       &none                &kp HOME             &kp PG_DN       &kp PG_UP     &kp END          &none
+			                                           &none          &none                &bspc_del            &none
 			>;
 		};
 
@@ -196,10 +207,10 @@
 		fun_layer {
 			label = "FUN";
 			bindings = <
-			&none          &none       &none        &none         &kp CAPS                 &kp F7              &kp F8         &kp F9       &none           &none
-			&kp LCTRL      &kp LGUI    &kp LALT     &kp LSHIFT    &none                    &kp F4              &kp F5         &kp F6       &none           &none
-			&none          &none       &none        &none         &none                    &kp F1              &kp F2         &kp F3       &none           &none
-			                                        &none     &none                  &none               &kp F10
+			&none           &none        &none         &none          &kp CAPS             &kp F7               &kp F8          &kp F9        &none            &none
+			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp F4               &kp F5          &kp F6        &none            &none
+			&none           &none        &none         &none          &none                &kp F1               &kp F2          &kp F3        &none            &none
+			                                           &none          &none                &none                &kp F10
 			>;
 		};
 
@@ -207,10 +218,10 @@
 		blue_layer {
 			label = "BT";
 			bindings = <
-			&none          &none       &none        &bt BT_CLR    &bt BT_SEL 0             &bt BT_SEL 0        &bt BT_CLR     &none        &none           &none
-			&bootloader    &none       &none        &none         &bt BT_SEL 1             &bt BT_SEL 1        &none          &none        &none           &bootloader
-			&studio_unlock &none       &none        &out OUT_TOG  &bt BT_SEL 2             &bt BT_SEL 2        &out OUT_TOG   &none        &none           &studio_unlock
-			                                        &none         &none                    &none               &none
+			&none           &none        &none         &bt BT_CLR     &bt BT_SEL 0         &bt BT_SEL 0         &bt BT_CLR      &none         &none            &none
+			&bootloader     &none        &none         &none          &bt BT_SEL 1         &bt BT_SEL 1         &none           &none         &none            &bootloader
+			&studio_unlock  &none        &none         &out OUT_TOG   &bt BT_SEL 2         &bt BT_SEL 2         &out OUT_TOG    &none         &none            &studio_unlock
+			                                           &none          &none                &none                &none
 			>;
 		};
 
@@ -218,10 +229,10 @@
 		mou_layer {
 			label = "MOUSE";
 			bindings = <
-			&none          &none       &none        &none         &none                    &none               &none          &none        &none           &none
-			&kp LCTRL      &kp LGUI    &kp LALT     &kp LSHIFT    &none                    &mmv MOVE_LEFT      &mmv MOVE_DOWN &mmv MOVE_UP &mmv MOVE_RIGHT &none
-			&none          &none       &none        &none         &none                    &msc SCRL_LEFT      &msc SCRL_DOWN &msc SCRL_UP &msc SCRL_RIGHT &none
-			                                        &none         &none                    &mkp LCLK           &mkp RCLK
+			&none           &none        &none         &none          &none                &none                &none           &none         &none            &none
+			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &mmv MOVE_LEFT       &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &none
+			&none           &none        &none         &none          &none                &msc SCRL_LEFT       &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &none
+			                                           &none          &none                &mkp LCLK            &mkp RCLK
 			>;
 		};
 	};
