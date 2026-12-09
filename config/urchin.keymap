@@ -103,52 +103,16 @@
 		};
 
 		// W + S
-		combo_lbrc {
-			timeout-ms = <50>;
-			key-positions = <1 11>;
-			layers = <BASE>;
-			bindings = <&kp LBRC>;
-		};
 
 		// E + D
-		combo_lbkt {
-			timeout-ms = <50>;
-			key-positions = <2 12>;
-			layers = <BASE>;
-			bindings = <&kp LBKT>;
-		};
 
 		// R + F
-		combo_lpar {
-			timeout-ms = <50>;
-			key-positions = <3 13>;
-			layers = <BASE>;
-			bindings = <&kp LPAR>;
-		};
 
 		// U + J
-		combo_rpar {
-			timeout-ms = <50>;
-			key-positions = <6 16>;
-			layers = <BASE>;
-			bindings = <&kp RPAR>;
-		};
 
 		// I + K
-		combo_rbkt {
-			timeout-ms = <50>;
-			key-positions = <7 17>;
-			layers = <BASE>;
-			bindings = <&kp RBKT>;
-		};
 
 		// O + L
-		combo_rbrc {
-			timeout-ms = <50>;
-			key-positions = <8 18>;
-			layers = <BASE>;
-			bindings = <&kp RBRC>;
-		};
 	};
 
 	keymap {
@@ -171,7 +135,7 @@
 			bindings = <
 			&kp BSLH        &kp TILDE    &kp GRAVE     &kp SQT        &kp DQT              &kp N7               &kp N8          &kp N9        &kp MINUS        &kp FSLH
 			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp N4               &kp N5          &kp N6        &kp LS(EQUAL)    &kp LS(N8)
-			&none           &none        &none         &none          &none                &kp N1               &kp N2          &kp N3        &kp COMMA        &kp EQUAL
+			&none           &kp LBKT        &kp LPAR         &kp RPAR          &kp RBKT                &kp N1               &kp N2          &kp N3        &kp COMMA        &kp EQUAL
 			                                           &none          &none                &bspc_del            &kp N0
 			>;
 		};
