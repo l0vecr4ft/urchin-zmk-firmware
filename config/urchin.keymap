@@ -133,9 +133,9 @@
 		nsym_layer {
 			label = "NSYM";
 			bindings = <
-			&kp BSLH        &kp TILDE    &kp GRAVE     &kp SQT        &kp DQT              &kp N7               &kp N8          &kp N9        &kp MINUS        &kp FSLH
+			&none        &none    &kp LBKT     &kp RBKT        &none              &kp N7               &kp N8          &kp N9        &kp MINUS        &kp FSLH
 			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp N4               &kp N5          &kp N6        &kp LS(EQUAL)    &kp LS(N8)
-			&none           &kp LBKT        &kp LPAR         &kp RPAR          &kp RBKT                &kp N1               &kp N2          &kp N3        &kp COMMA        &kp EQUAL
+			&none           &kp LBRC        &kp LPAR         &kp RPAR          &kp RBRC                &kp N1               &kp N2          &kp N3        &kp COMMA        &kp EQUAL
 			                                           &none          &none                &bspc_del            &kp N0
 			>;
 		};
@@ -155,9 +155,9 @@
 		fun_layer {
 			label = "FUN";
 			bindings = <
-			&none           &none        &none         &none          &kp CAPS             &kp F7               &kp F8          &kp F9        &none            &none
+			&kp TILDE           &kp BSLH        &kp GRAVE         &kp SQT          &kp DQT             &kp F7               &kp F8          &kp F9        &none            &none
 			&kp LCTRL       &kp LGUI     &kp LALT      &kp LSHIFT     &none                &kp F4               &kp F5          &kp F6        &none            &none
-			&none           &none        &none         &none          &none                &kp F1               &kp F2          &kp F3        &none            &none
+			&kp CAPS           &none        &none         &none          &none                &kp F1               &kp F2          &kp F3        &none            &none
 			                                           &none          &none                &none                &kp F10
 			>;
 		};
