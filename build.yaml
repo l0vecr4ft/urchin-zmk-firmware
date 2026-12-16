@@ -1,49 +1,15 @@
-# This file generates the GitHub Actions matrix
-# For simple board + shield combinations, add them
-# to the top level board and shield arrays, for more
-# control, add individual board + shield combinations to
-# the `include` property, e.g:
-#
-# board: [ "nice_nano_v2" ]
-# shield: [ "corne_left", "corne_right" ]
-# include:
-#   - board: bdn9_rev2
-#   - board: nice_nano_v2
-#     shield: reviung41
-#
 ---
 include:
   - board: nice_nano_v2
     shield: urchin_left nice_view_adapter nice_epaper
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
-  # Optional BLE test for the left half. Keep the standard build for comparison.
-  - board: nice_nano_v2
-    shield: urchin_left nice_view_adapter nice_epaper
-    snippet: studio-rpc-usb-uart
-    artifact-name: urchin_left_ble_test
-    cmake-args: >-
-      -DCONFIG_ZMK_STUDIO=y
-      -DCONFIG_BT_PERIPHERAL_PREF_MIN_INT=9
-      -DCONFIG_BT_PERIPHERAL_PREF_MAX_INT=12
-      -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
-  # Test the standard left build without Zephyr's automatic BLE parameter request.
-  - board: nice_nano_v2
-    shield: urchin_left nice_view_adapter nice_epaper
-    snippet: studio-rpc-usb-uart
-    artifact-name: urchin_left_ble_no_auto_update
-    cmake-args: >-
-      -DCONFIG_ZMK_STUDIO=y
-      -DCONFIG_BT_GAP_AUTO_UPDATE_CONN_PARAMS=n
-  # Compare with no_auto_update by changing only the preferred peripheral latency.
-  - board: nice_nano_v2
-    shield: urchin_left nice_view_adapter nice_epaper
-    snippet: studio-rpc-usb-uart
-    artifact-name: urchin_left_ble_no_auto_update_latency0
+    # Solo sulla centrale, come nella prova 7.
     cmake-args: >-
       -DCONFIG_ZMK_STUDIO=y
       -DCONFIG_BT_GAP_AUTO_UPDATE_CONN_PARAMS=n
       -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
+      -DCONFIG_ZMK_DISPLAY_DEDICATED_THREAD_PRIORITY=10
+      -DCONFIG_ZMK_DISPLAY_TICK_PERIOD_MS=50
   - board: nice_nano_v2
     shield: urchin_right nice_view_adapter nice_epaper
   - board: nice_nano_v2

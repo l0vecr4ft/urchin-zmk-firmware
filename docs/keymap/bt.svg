@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="562" viewBox="0 0 1360 562" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" xml:lang="it">
+<title>Urchin · BT · Tieni Q + P</title>
+<rect width="1360" height="562" rx="24" fill="#101c2e"/>
+<g transform="translate(680 205)">
+<text y="-43" font-size="19" fill="#ffa58e" font-weight="600">L A Y E R   04</text>
+<text y="19" font-size="52" fill="#f5f8fc" font-weight="700">BT</text>
+<text y="66" font-size="25" fill="#ffa58e" font-weight="600">Tieni Q + P</text>
+</g>
+<g transform="translate(80.0 180.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="13" font-size="38" fill="#13243b" font-weight="700">Q</text></g>
+<g transform="translate(180.0 105.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(280.0 80.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(380.0 105.0)"><title>&amp;bt BT_CLR</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffc2b1"/><text y="0" font-size="19" fill="#13243b" font-weight="700">Elimina</text><text y="28" font-size="19" fill="#26577c" font-weight="600">legame</text></g>
+<g transform="translate(480.0 130.0)"><title>&amp;bt BT_SEL 0</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 0</text></g>
+<g transform="translate(880.0 130.0)"><title>&amp;bt BT_SEL 0</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 0</text></g>
+<g transform="translate(980.0 105.0)"><title>&amp;bt BT_CLR</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffc2b1"/><text y="0" font-size="19" fill="#13243b" font-weight="700">Elimina</text><text y="28" font-size="19" fill="#26577c" font-weight="600">legame</text></g>
+<g transform="translate(1080.0 80.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1180.0 105.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1280.0 155.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="13" font-size="38" fill="#13243b" font-weight="700">P</text></g>
+<g transform="translate(80.0 280.0)"><title>&amp;bootloader</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffc2b1"/><text y="10" font-size="29" fill="#13243b" font-weight="700">Boot</text></g>
+<g transform="translate(180.0 205.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(280.0 180.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(380.0 205.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(480.0 230.0)"><title>&amp;bt BT_SEL 1</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 1</text></g>
+<g transform="translate(880.0 230.0)"><title>&amp;bt BT_SEL 1</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 1</text></g>
+<g transform="translate(980.0 205.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1080.0 180.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1180.0 205.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1280.0 255.0)"><title>&amp;bootloader</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffc2b1"/><text y="10" font-size="29" fill="#13243b" font-weight="700">Boot</text></g>
+<g transform="translate(80.0 380.0)"><title>&amp;studio_unlock</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="7" font-size="22" fill="#13243b" font-weight="700">Studio</text></g>
+<g transform="translate(180.0 305.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(280.0 280.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(380.0 305.0)"><title>&amp;out OUT_TOG</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="0" font-size="29" fill="#13243b" font-weight="700">USB</text><text y="28" font-size="19" fill="#26577c" font-weight="600">↔ BLE</text></g>
+<g transform="translate(480.0 330.0)"><title>&amp;bt BT_SEL 2</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 2</text></g>
+<g transform="translate(880.0 330.0)"><title>&amp;bt BT_SEL 2</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#ffa58e"/><text y="10" font-size="29" fill="#13243b" font-weight="700">BT 2</text></g>
+<g transform="translate(980.0 305.0)"><title>&amp;out OUT_TOG</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="0" font-size="29" fill="#13243b" font-weight="700">USB</text><text y="28" font-size="19" fill="#26577c" font-weight="600">↔ BLE</text></g>
+<g transform="translate(1080.0 280.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1180.0 305.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="translate(1280.0 355.0)"><title>&amp;studio_unlock</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="7" font-size="22" fill="#13243b" font-weight="700">Studio</text></g>
+<g transform="rotate(15 528.0 894.5) translate(330.0 480.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="rotate(30 403.0 844.5) translate(355.0 455.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="rotate(-30 878.0 969.5) translate(1055.0 505.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+<g transform="rotate(-15 903.0 894.5) translate(1030.0 462.0)"><title>&amp;none</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#1b2b40"/><text y="13" font-size="38" fill="#60748e" font-weight="700">·</text></g>
+</svg>

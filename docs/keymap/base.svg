@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="562" viewBox="0 0 1360 562" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" xml:lang="it">
+<title>Urchin · BASE · Tocca / tieni</title>
+<rect width="1360" height="562" rx="24" fill="#101c2e"/>
+<g transform="translate(680 205)">
+<text y="-43" font-size="19" fill="#66e4ce" font-weight="600">L A Y E R   00</text>
+<text y="19" font-size="52" fill="#f5f8fc" font-weight="700">BASE</text>
+<text y="66" font-size="25" fill="#66e4ce" font-weight="600">Tocca / tieni</text>
+</g>
+<g transform="translate(80.0 180.0)"><title>&amp;kp Q</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">Q</text></g>
+<g transform="translate(180.0 105.0)"><title>&amp;kp W</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">W</text></g>
+<g transform="translate(280.0 80.0)"><title>&amp;kp E</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">E</text></g>
+<g transform="translate(380.0 105.0)"><title>&amp;kp R</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">R</text></g>
+<g transform="translate(480.0 130.0)"><title>&amp;kp T</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">T</text></g>
+<g transform="translate(880.0 130.0)"><title>&amp;kp Y</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">Y</text></g>
+<g transform="translate(980.0 105.0)"><title>&amp;kp U</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">U</text></g>
+<g transform="translate(1080.0 80.0)"><title>&amp;kp I</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">I</text></g>
+<g transform="translate(1180.0 105.0)"><title>&amp;kp O</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">O</text></g>
+<g transform="translate(1280.0 155.0)"><title>&amp;kp P</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">P</text></g>
+<g transform="translate(80.0 280.0)"><title>&amp;hrm LCTRL A</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">A</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Ctrl</text></g>
+<g transform="translate(180.0 205.0)"><title>&amp;hrm LGUI S</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">S</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Cmd</text></g>
+<g transform="translate(280.0 180.0)"><title>&amp;hrm LALT D</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">D</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Opt</text></g>
+<g transform="translate(380.0 205.0)"><title>&amp;hrm LSHIFT F</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">F</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Shift</text></g>
+<g transform="translate(480.0 230.0)"><title>&amp;hrm LC(LA(LGUI)) G</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">G</text><text y="28" font-size="19" fill="#26577c" font-weight="600">⌃⌥⌘</text></g>
+<g transform="translate(880.0 230.0)"><title>&amp;hrm LC(LA(LGUI)) H</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">H</text><text y="28" font-size="19" fill="#26577c" font-weight="600">⌃⌥⌘</text></g>
+<g transform="translate(980.0 205.0)"><title>&amp;hrm RSHIFT J</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">J</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Shift</text></g>
+<g transform="translate(1080.0 180.0)"><title>&amp;hrm RALT K</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">K</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Opt</text></g>
+<g transform="translate(1180.0 205.0)"><title>&amp;hrm RGUI L</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">L</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Cmd</text></g>
+<g transform="translate(1280.0 255.0)"><title>&amp;hrm RCTRL SEMI</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#bed7ec"/><text y="0" font-size="38" fill="#13243b" font-weight="700">;</text><text y="28" font-size="19" fill="#26577c" font-weight="600">Ctrl</text></g>
+<g transform="translate(80.0 380.0)"><title>&amp;kp Z</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">Z</text></g>
+<g transform="translate(180.0 305.0)"><title>&amp;kp X</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">X</text></g>
+<g transform="translate(280.0 280.0)"><title>&amp;kp C</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">C</text></g>
+<g transform="translate(380.0 305.0)"><title>&amp;kp V</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">V</text></g>
+<g transform="translate(480.0 330.0)"><title>&amp;kp B</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">B</text></g>
+<g transform="translate(880.0 330.0)"><title>&amp;kp N</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">N</text></g>
+<g transform="translate(980.0 305.0)"><title>&amp;kp M</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">M</text></g>
+<g transform="translate(1080.0 280.0)"><title>&amp;kp COMMA</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">,</text></g>
+<g transform="translate(1180.0 305.0)"><title>&amp;kp DOT</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">.</text></g>
+<g transform="translate(1280.0 355.0)"><title>&amp;kp FSLH</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="13" font-size="38" fill="#13243b" font-weight="700">/</text></g>
+<g transform="rotate(15 528.0 894.5) translate(330.0 480.0)"><title>&amp;lt NSYM TAB</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#66e4ce"/><text y="0" font-size="29" fill="#13243b" font-weight="700">Tab</text><text y="28" font-size="19" fill="#13243b" font-weight="600">NSYM</text></g>
+<g transform="rotate(30 403.0 844.5) translate(355.0 455.0)"><title>&amp;lqt NAV SPACE</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#66e4ce"/><text y="0" font-size="22" fill="#13243b" font-weight="700">Spazio</text><text y="28" font-size="19" fill="#13243b" font-weight="600">NAV</text></g>
+<g transform="rotate(-30 878.0 969.5) translate(1055.0 505.0)"><title>&amp;lqt_bd FUN 0</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#66e4ce"/><text y="0" font-size="29" fill="#13243b" font-weight="700">Bksp</text><text y="28" font-size="19" fill="#13243b" font-weight="600">FUN</text></g>
+<g transform="rotate(-15 903.0 894.5) translate(1030.0 462.0)"><title>&amp;kp RETURN</title><rect x="-45" y="-45" width="90" height="90" rx="14" fill="#edf3f8"/><text y="9" font-size="27" fill="#13243b" font-weight="700">Invio</text></g>
+</svg>

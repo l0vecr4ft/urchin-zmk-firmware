@@ -101,18 +101,6 @@
 			key-positions = <30 31>;
 			bindings = <&tog MOU>;
 		};
-
-		// W + S
-
-		// E + D
-
-		// R + F
-
-		// U + J
-
-		// I + K
-
-		// O + L
 	};
 
 	keymap {
