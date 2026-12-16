@@ -44,6 +44,23 @@ include:
       -DCONFIG_ZMK_STUDIO=y
       -DCONFIG_BT_GAP_AUTO_UPDATE_CONN_PARAMS=n
       -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
+  # Compare each variant with urchin_left_ble_no_auto_update_latency0.
+  - board: nice_nano_v2
+    shield: urchin_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: urchin_left_ble_no_display
+    cmake-args: >-
+      -DCONFIG_ZMK_STUDIO=y
+      -DCONFIG_ZMK_DISPLAY=n
+      -DCONFIG_BT_GAP_AUTO_UPDATE_CONN_PARAMS=n
+      -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
+  - board: nice_nano_v2
+    shield: urchin_left nice_view_adapter nice_epaper
+    artifact-name: urchin_left_ble_no_studio
+    cmake-args: >-
+      -DCONFIG_ZMK_STUDIO=n
+      -DCONFIG_BT_GAP_AUTO_UPDATE_CONN_PARAMS=n
+      -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
   - board: nice_nano_v2
     shield: urchin_right nice_view_adapter nice_epaper
   - board: nice_nano_v2

@@ -23,7 +23,7 @@ Il firmware viene compilato da GitHub Actions a ogni push: scarica gli artifact 
 
 Per creare una configurazione tua a partire da questa, vedi [GETTING_STARTED.md](./GETTING_STARTED.md).
 
-## Impostazioni (`config/urchin.conf`)
+## Impostazioni (`config/urchin.conf` e `config/nice_epaper.conf`)
 
 * Bluetooth con potenza TX aumentata (+8 dBm)
 * Puntatore/mouse emulato (`CONFIG_ZMK_POINTING`)
