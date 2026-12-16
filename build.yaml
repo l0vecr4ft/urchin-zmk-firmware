@@ -17,6 +17,16 @@ include:
     shield: urchin_left nice_view_adapter nice_epaper
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
+  # Optional BLE test for the left half. Keep the standard build for comparison.
+  - board: nice_nano_v2
+    shield: urchin_left nice_view_adapter nice_epaper
+    snippet: studio-rpc-usb-uart
+    artifact-name: urchin_left_ble_test
+    cmake-args: >-
+      -DCONFIG_ZMK_STUDIO=y
+      -DCONFIG_BT_PERIPHERAL_PREF_MIN_INT=9
+      -DCONFIG_BT_PERIPHERAL_PREF_MAX_INT=12
+      -DCONFIG_BT_PERIPHERAL_PREF_LATENCY=0
   - board: nice_nano_v2
     shield: urchin_right nice_view_adapter nice_epaper
   - board: nice_nano_v2
